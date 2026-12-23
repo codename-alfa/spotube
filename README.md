@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Unofficial Fork:** This repository (`codename-alfa/spotube`) is an unofficial fork of [team-spotube/spotube](https://github.com/team-spotube/spotube) that adds **Wireless Audio Bridge** (low-latency local network system audio streaming from desktop to Android over LAN/Wi-Fi).
+>
+> For builds, releases, and bug reports related to this fork, please use [codename-alfa/spotube](https://github.com/codename-alfa/spotube/issues) rather than the upstream repository. Licensed under AGPL-3.0 (see [LICENSE](LICENSE)).
+
 <div align="center">
   <img width="600" src="assets/branding/spotube_banner.png" alt="Spotube Logo">
 
